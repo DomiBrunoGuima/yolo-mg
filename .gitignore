@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# Dados gerados em execução
+evidence/
+reports/
+dataset/
+screen_region.yaml
+
+# Modelos baixados pelo fast-alpr (ficam no cache do sistema)
+*.onnx
+
+# Configs locais com credenciais
+config.yaml

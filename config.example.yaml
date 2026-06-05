@@ -1,0 +1,22 @@
+# Intervalo entre capturas (segundos)
+capture_interval: 2.0
+
+# Segundos antes de tentar reconectar após queda
+reconnect_delay: 5.0
+
+# 0 = tenta reconectar indefinidamente
+max_reconnect_attempts: 0
+
+# Pasta raiz onde os frames serão salvos
+output_dir: dataset
+
+# Qualidade JPEG salvo (0-100)
+jpeg_quality: 90
+
+# Protocolo de transporte RTSP: tcp (mais estável) ou udp
+rtsp_transport: tcp
+
+cameras:
+  - name: cam_entrada
+    url: rtsp://usuario:senha@192.168.1.100:554/cam/realmonitor?channel=1&subtype=0
+    enabled: true

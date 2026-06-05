@@ -1,0 +1,11 @@
+# Câmera RTSP → dataset
+opencv-python>=4.9
+pyyaml>=6.0
+
+# Detecção de placas via tela
+fast-alpr>=0.1.0
+mss>=9.0
+Pillow>=10.0
+
+# Relatórios Excel
+openpyxl>=3.1
